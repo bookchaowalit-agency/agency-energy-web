@@ -32,10 +32,8 @@ Energy developer, industrial owner และ infrastructure investor: a visitor 
 ## Live URL and deploy state
 
 - Live: https://solo-agency-energy.vercel.app (HTTP 200 on 2026-10-23).
-- The Vercel project `solo-agency-energy` has no Git link, so a push to `main` does not deploy. The last production deploy
-  is the CVE patch (2026-10-23 11:45, commit bcd8ad0), made by Vercel CLI under the owner's one-off exception. Later `main` commits (tests,
-  Sentry, CI, docs, the trailing-slash canonical fix) stay undeployed until the owner connects Vercel Git to
-  `bookchaowalit-agency/agency-energy-web` (owner action D9).
+- The Vercel project `solo-agency-energy` is Git-linked to `bookchaowalit-agency/agency-energy-web`, production branch `main`, so a push to `main` starts a production deploy (production updates once the build succeeds)
+  (verified 2026-11-28 via the Vercel API); production was at `main` HEAD a85168a (Git-sourced deploy) on that date. CI and the Vercel deploy run separately.
 - `NEXT_PUBLIC_SENTRY_DSN` is set on the Vercel project (Sentry project `agency-energy-web`, org `personal-yu0`);
   it takes effect with the next deploy.
 

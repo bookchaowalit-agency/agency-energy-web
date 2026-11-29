@@ -4,7 +4,7 @@ A static showcase site for the Solo Empire **Energy** vertical: the positioning,
 ("Energy project development map (future)") and an honest readiness status, plus one pSEO service page. It is for positioning and message
 testing only. There is no database, account, API, payment, lead form or customer data.
 
-Live: https://solo-agency-energy.vercel.app (deployed by Vercel CLI; it can lag `main`, see `PRODUCT.md`).
+Live: https://solo-agency-energy.vercel.app (Git-linked, a push to `main` starts a deploy; see `PRODUCT.md`).
 
 ## Pages
 
