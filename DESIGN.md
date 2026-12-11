@@ -44,3 +44,14 @@ Vendored `app/design-floor/tokens.css` (header `css-vars` 1.0.0, แก้ไม
 `--accent-text` `#f4c744` (สีเน้นเมื่อใช้เป็นตัวอักษร) 11.31:1 บนพื้นหลัง, 9.5:1 บน panel
 
 Dark mode: ไม่มี (visual world นี้มีธีมเดียว) Waivers: ไม่มี
+
+## Page structure
+
+หน้าแรกเป็นผังโครงการพลังงานมองจากด้านบน (`app/page.tsx`, สไตล์ใน `app/structure.css`)
+
+- Hero เต็มความกว้างบนตารางสำรวจ: วงโคจรและดวงอาทิตย์ของ artifact ขยายใหญ่ล้นขอบขวา, promise / thesis / CTA / caption อยู่ซ้าย
+- แถบ legend: สำหรับใคร / เริ่มจาก / สถานะ พร้อมสัญลักษณ์ผัง
+- SITE CONDITION: problem อยู่บนเส้นขอบฟ้าที่มีดวงอาทิตย์ครึ่งดวง
+- `#offer`: 4 แปลง (PLOT A offer, B array = scope เป็นแผงเซลล์ 2×2, C asset, D fit) วางรอบเส้น grid กลางและดวงอาทิตย์; จอแคบเป็นราวแนวตั้งด้านซ้าย
+- `#flow`: แถบเต็มความกว้าง `PROJECT → PERMIT → GRID` พร้อม FlowDiagram
+- `#readiness`: METER, readiness note มีแถบเหลืองด้านบน
