@@ -1,0 +1,70 @@
+/*
+ * Identity layer (2026-12-11, DESIGN.md "Identity"). Loaded last.
+ * Energy is a solar site plan at night-shift contrast: sun-ring mark, meter-segment nav, a
+ * rising-sun button, headings that open with a half-risen sun, and the hero art drawn as the site
+ * from above (sun path, panel plots, inverters, substation, grid line) instead of plain orbits.
+ */
+
+:root { --sun: #f4c744; --night: #121714; }
+
+/* Mark: a sun ring over a horizon. */
+.sun-mark { flex: none; width: 44px; height: 44px; padding: 0; background: none; border: 0; border-radius: 0; }
+.sun-mark-ray { stroke: var(--sun); stroke-width: 2.2; stroke-linecap: round; }
+.sun-mark-ring { fill: none; stroke: var(--sun); stroke-width: 1.4; }
+.sun-mark-disc { fill: var(--sun); }
+.sun-mark-horizon { stroke: #f4f3e7; stroke-width: 2.4; }
+.sun-mark-horizon-thin { stroke: #b1b7a7; stroke-width: 1.2; }
+.archetype-solarfield .brand-mark.sun-mark { border-radius: 0; }
+
+/* Header: meter-segment nav. */
+.field-header .brand strong { font-size: 18px; letter-spacing: .06em; text-transform: uppercase; }
+.field-shell .site-header nav { gap: 0 6px; }
+.field-shell .site-header nav a { gap: 8px; padding: 0 14px; color: var(--ink); border: 1px solid var(--line); border-radius: 4px; }
+.field-shell .site-header nav a::before { width: 8px; height: 8px; background: var(--sun); content: ''; }
+.field-shell .site-header nav a:nth-child(2)::before { background: transparent; border: 2px solid var(--sun); }
+.field-shell .site-header nav a:nth-child(3)::before { border-radius: 50%; }
+.field-shell .site-header nav a:hover { color: var(--night); background: var(--sun); border-color: var(--sun); text-decoration: none; }
+.field-shell .site-header nav a:hover::before { background: var(--night); border-color: var(--night); }
+
+/* Button: a rising sun — solid yellow with a round leading edge. */
+.field-shell .primary-link { padding: 12px 22px 12px 26px; color: var(--night); background: var(--sun); border: 0; border-radius: 999px 4px 4px 999px; }
+.field-shell .primary-link:hover { color: var(--night); background: #ffd968; }
+.field-shell .primary-link:focus-visible { outline-color: #f4f3e7; }
+
+/* Hero art: the site plan, fully on screen, no orbit rings. */
+.field-hero-art { right: max(var(--field-pad), 2vw); width: min(52vw, 760px); }
+.field-hero-art::before, .field-hero-art::after { display: none; }
+.sun-art svg { display: block; width: 100%; height: auto; }
+.sun-path { fill: none; stroke: #6b7566; stroke-width: 1.4; stroke-dasharray: 4 6; }
+.sun-path-low { stroke: #4b5548; }
+.sun-hour { fill: #b1b7a7; }
+.sun-glow { fill: rgba(244, 199, 68, .16); }
+.sun-disc { fill: var(--sun); }
+.sun-horizon { stroke: var(--sun); stroke-width: 1.6; }
+.sun-plot { fill: #1a221c; stroke: #3e493d; }
+.sun-panel { fill: #2c3a4a; stroke: #6f8aa6; stroke-width: 1; }
+.sun-block { fill: #1e281f; stroke: var(--sun); stroke-width: 1.6; }
+.sun-cable { fill: none; stroke: var(--sun); stroke-width: 1.6; stroke-dasharray: 6 4; }
+.sun-sub { fill: none; stroke: #f4f3e7; stroke-width: 1.6; }
+.sun-sub-x { stroke: #b1b7a7; }
+.sun-tower { fill: none; stroke: #f4f3e7; stroke-width: 1.6; stroke-linejoin: round; }
+.sun-grid { fill: none; stroke: #f4f3e7; stroke-width: 1.2; }
+.sun-text { fill: #b1b7a7; font-family: var(--mono); font-size: 13px; letter-spacing: .1em; }
+.sun-text-strong { fill: #f4f3e7; font-weight: 700; }
+
+/* Section headings: a half-risen sun before every h2 (the site-condition heading already sits under its own). */
+.field-plan h2::before, .field-band h2::before, .field-meter h2::before { display: inline-block; width: 26px; height: 13px; margin-right: 14px; background: var(--sun); border-radius: 26px 26px 0 0; box-shadow: 0 2px 0 var(--sun); content: ''; vertical-align: .18em; }
+.field-label { display: inline-flex; align-items: center; gap: 8px; }
+.field-label::before { width: 18px; height: 2px; background: var(--sun); content: ''; }
+.field-panel { border-top-width: 1px; box-shadow: inset 0 3px 0 var(--sun); }
+
+@media (max-width: 900px) {
+  .field-hero-art { right: auto; width: min(100%, 520px); }
+}
+@media (max-width: 650px) {
+  .field-shell .site-header nav a { padding: 0 10px; }
+  .sun-art text { display: none; }
+}
+
+/* Service pages: same mark. */
+.pseo-brand-mark.sun-mark { width: 44px; height: 44px; border-radius: 0; }
