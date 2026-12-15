@@ -60,8 +60,6 @@ export function HeroArt() {
         <path d="M508 390 l38 28 M546 390 l-38 28" className="sun-sub-x" />
         <path d="M527 382 V300 M512 300 h30 M516 316 h22 M527 300 l-10 -30 h20 Z" className="sun-tower" />
         <path d="M527 270 C560 262 580 258 598 256" className="sun-grid" />
-        <text x="430" y="320" className="sun-text">INV</text>
-        <text x="500" y="446" className="sun-text">GRID</text>
 
         <text x="70" y="556" className="sun-text sun-text-strong">PROJECT / PERMIT / GRID</text>
         <text x="70" y="580" className="sun-text">OPERATING RISK VISIBLE</text>

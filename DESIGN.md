@@ -51,10 +51,10 @@ Dark mode: ไม่มี (visual world นี้มีธีมเดียว
 
 - Hero เต็มความกว้างบนตารางสำรวจ: วงโคจรและดวงอาทิตย์ของ artifact ขยายใหญ่ล้นขอบขวา, promise / thesis / CTA / caption อยู่ซ้าย
 - แถบ legend: สำหรับใคร / เริ่มจาก / สถานะ พร้อมสัญลักษณ์ผัง
-- SITE CONDITION: problem อยู่บนเส้นขอบฟ้าที่มีดวงอาทิตย์ครึ่งดวง
-- `#offer`: 4 แปลง (PLOT A offer, B array = scope เป็นแผงเซลล์ 2×2, C asset, D fit) วางรอบเส้น grid กลางและดวงอาทิตย์; จอแคบเป็นราวแนวตั้งด้านซ้าย
+- ป้าย `01`: problem อยู่บนเส้นขอบฟ้าที่มีดวงอาทิตย์ครึ่งดวง
+- `#offer`: 4 แปลง (PLOT A offer, B scope เป็นแผงเซลล์ 2×2, C asset, D fit; ป้ายเป็นเลขกำกับอย่างเดียว) วางรอบเส้น grid กลางและดวงอาทิตย์; จอแคบเป็นราวแนวตั้งด้านซ้าย
 - `#flow`: แถบเต็มความกว้าง `PROJECT / PERMIT / GRID` พร้อม FlowDiagram
-- `#readiness`: METER, readiness note มีแถบเหลืองด้านบน
+- `#readiness`: ป้าย `02`, readiness note มีแถบเหลืองด้านบน
 
 ## Identity (รอบ 2, 2026-12-11)
 

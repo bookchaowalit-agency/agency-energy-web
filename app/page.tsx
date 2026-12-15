@@ -34,7 +34,7 @@ export default function HomePage() {
             <HeroArt />
           </div>
           <div className="field-hero-copy">
-            <p className="field-coord" lang="en">SITE {String(site.number).padStart(2, '0')} · PLAN VIEW</p>
+            <p className="field-coord" lang="en">SITE {String(site.number).padStart(2, '0')}</p>
             <h1><LangText text={site.promise} /></h1>
             <p className="field-thesis"><LangText text={site.design.thesis} /></p>
             <div className="hero-actions">
@@ -55,32 +55,32 @@ export default function HomePage() {
         </section>
 
         <section className="field-horizon" aria-labelledby="field-problem">
-          <p className="field-label" lang="en">SITE CONDITION</p>
+          <p className="field-label" lang="en">01</p>
           <h2 id="field-problem">โจทย์ที่ต้องทำให้เห็นชัด</h2>
           <p className="field-horizon-text">{site.problem}</p>
         </section>
 
         <section id="offer" className="field-plan" aria-labelledby="field-offer">
           <div className="field-panel field-intro">
-            <p className="field-label" lang="en">PLOT A · OFFER</p>
+            <p className="field-label" lang="en">PLOT A</p>
             <h2 id="field-offer">{site.offer}</h2>
             <p>{site.offerDetail}</p>
           </div>
           <div className="field-core" aria-hidden="true"><span className="field-core-sun" /><span className="field-core-line" /></div>
           <div className="field-panel field-scope">
-            <p className="field-label" lang="en">PLOT B · ARRAY</p>
+            <p className="field-label" lang="en">PLOT B</p>
             <h3>ขอบเขตตั้งต้น</h3>
             <ul className="field-array">
               {site.scope.map((item, index) => <li key={item}><span aria-hidden="true">B{index + 1}</span><strong><LangText text={item} /></strong></li>)}
             </ul>
           </div>
           <div className="field-panel field-asset">
-            <p className="field-label" lang="en">PLOT C · ASSET</p>
+            <p className="field-label" lang="en">PLOT C</p>
             <h3>สิ่งที่ต้อง build</h3>
             <p>{site.asset}</p>
           </div>
           <div className="field-panel field-fit">
-            <p className="field-label" lang="en">PLOT D · FIT</p>
+            <p className="field-label" lang="en">PLOT D</p>
             <h3>fit ตอนนี้</h3>
             <p>{site.fit}</p>
           </div>
@@ -96,7 +96,7 @@ export default function HomePage() {
 
         <section id="readiness" className="field-meter" aria-labelledby="field-readiness">
           <div>
-            <p className="field-label" lang="en">METER</p>
+            <p className="field-label" lang="en">02</p>
             <h2 id="field-readiness">สถานะที่พูดได้ตรง ๆ</h2>
             <p>หน้านี้เป็นตัวอย่างแนวคิดบริการ ยังไม่มีแบบฟอร์มรับงานและไม่เก็บข้อมูลลูกค้า</p>
           </div>
