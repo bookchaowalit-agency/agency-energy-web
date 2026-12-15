@@ -71,7 +71,7 @@
 .field-array > li > span { display: inline-block; color: var(--accent-text, var(--accent)); background: var(--bg); font-family: var(--mono); font-size: 12px; }
 .field-array strong { display: block; width: fit-content; margin-top: 18px; padding: 0 4px; background: var(--bg); font-size: 17px; font-weight: 600; line-height: 1.6; overflow-wrap: anywhere; }
 
-/* Flow: a full-bleed band labelled project → permit → grid. */
+/* Flow: a full-bleed band labelled project / permit / grid. */
 .field-band { padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px); background: var(--panel); border-top: 3px solid var(--accent); border-bottom: 1px solid var(--line); }
 .field-band-inner { display: flex; flex-direction: column; gap: 14px; }
 .field-band h2 { margin: 0; font-family: var(--sans); font-size: clamp(28px, 3.4vw, 46px); font-weight: 700; letter-spacing: normal; line-height: 1.35; }

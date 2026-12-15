@@ -11,7 +11,7 @@ import '@bookchaowalit/ui-flow-diagram/styles.css';
 
 
 // Home page as a solar site plan seen from above: a full-width night hero with the orbit art large,
-// the offer laid out as panels around a central sun and grid line, and the flow as a project → permit → grid band.
+// the offer laid out as panels around a central sun and grid line, and the flow as a project / permit / grid band.
 export default function HomePage() {
   const readiness = readinessCopy(site.status);
   // Widened so the same page compiles for every vertical, whatever its status literal.
@@ -88,7 +88,7 @@ export default function HomePage() {
 
         <section id="flow" className="flow-section field-band" aria-labelledby="flow-title">
           <div className="field-band-inner">
-            <p className="field-label" lang="en">PROJECT → PERMIT → GRID</p>
+            <p className="field-label" lang="en">PROJECT / PERMIT / GRID</p>
             <h2 id="flow-title">ขั้นตอนทำงาน</h2>
             <FlowDiagram spec={serviceFlow} ariaLabel={`${site.offer}: ${pseoService.workflow.join(' → ')}`} />
           </div>

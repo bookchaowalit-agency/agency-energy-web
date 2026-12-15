@@ -27,22 +27,22 @@
 .field-shell .site-header nav a:hover::before { background: var(--night); border-color: var(--night); }
 
 /* Button: a rising sun — solid yellow with a round leading edge. */
-.field-shell .primary-link { padding: 12px 22px 12px 26px; color: var(--night); background: var(--sun); border: 0; border-radius: 999px 4px 4px 999px; }
-.field-shell .primary-link:hover { color: var(--night); background: #ffd968; }
+.field-shell .primary-link { padding: 10px 20px 10px 24px; color: var(--night); background: var(--sun); border: 2px solid transparent; border-radius: 999px 4px 4px 999px; }
+.field-shell .primary-link:hover { color: var(--night); background: #f4f3e7; }
 .field-shell .primary-link:focus-visible { outline-color: #f4f3e7; }
 
 /* Hero art: the site plan, fully on screen, no orbit rings. */
 .field-hero-art { right: max(var(--field-pad), 2vw); width: min(52vw, 760px); }
 .field-hero-art::before, .field-hero-art::after { display: none; }
 .sun-art svg { display: block; width: 100%; height: auto; }
-.sun-path { fill: none; stroke: #6b7566; stroke-width: 1.4; stroke-dasharray: 4 6; }
-.sun-path-low { stroke: #4b5548; }
+.sun-path { fill: none; stroke: #b1b7a7; stroke-opacity: .6; stroke-width: 1.4; stroke-dasharray: 4 6; }
+.sun-path-low { stroke: #3e493d; stroke-opacity: 1; }
 .sun-hour { fill: #b1b7a7; }
 .sun-glow { fill: rgba(244, 199, 68, .16); }
 .sun-disc { fill: var(--sun); }
 .sun-horizon { stroke: var(--sun); stroke-width: 1.6; }
-.sun-plot { fill: #1a221c; stroke: #3e493d; }
-.sun-panel { fill: #2c3a4a; stroke: #6f8aa6; stroke-width: 1; }
+.sun-plot { fill: var(--night); stroke: #3e493d; }
+.sun-panel { fill: #1e281f; stroke: #b1b7a7; stroke-width: 1; }
 .sun-block { fill: #1e281f; stroke: var(--sun); stroke-width: 1.6; }
 .sun-cable { fill: none; stroke: var(--sun); stroke-width: 1.6; stroke-dasharray: 6 4; }
 .sun-sub { fill: none; stroke: #f4f3e7; stroke-width: 1.6; }
@@ -65,6 +65,3 @@
   .field-shell .site-header nav a { padding: 0 10px; }
   .sun-art text { display: none; }
 }
-
-/* Service pages: same mark. */
-.pseo-brand-mark.sun-mark { width: 44px; height: 44px; border-radius: 0; }
