@@ -32,7 +32,9 @@
 .field-shell .primary-link:focus-visible { outline-color: #f4f3e7; }
 
 /* Hero art: the site plan, fully on screen, no orbit rings. */
-.field-hero-art { right: max(var(--field-pad), 2vw); width: min(52vw, 760px); }
+/* The art takes only the room beside the copy (pad + min(640px, 52vw)): it never runs behind the
+   heading, from 901px (365px of art at 1024px) up to wide screens (760px at most). */
+.field-hero-art { right: max(var(--field-pad), 2vw); width: min(760px, calc(100% - var(--field-pad) - min(640px, 52vw) - max(var(--field-pad), 2vw) - 24px)); }
 .field-hero-art::before, .field-hero-art::after { display: none; }
 .sun-art svg { display: block; width: 100%; height: auto; }
 .sun-path { fill: none; stroke: #b1b7a7; stroke-opacity: .6; stroke-width: 1.4; stroke-dasharray: 4 6; }
