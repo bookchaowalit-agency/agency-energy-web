@@ -10,7 +10,7 @@
 
 ## Signature artifact
 
-Future project capability preview — no energy production or economics guarantee.
+ภาพตัวอย่างแนวคิด ไม่ได้ผลิตไฟฟ้าและไม่รับประกันความคุ้มทุน
 
 Artifact ใช้ geometry ที่อธิบายภาษาของ vertical นี้และทำหน้าที่เป็น evidence loom: buyer → problem → offer → readiness
 
@@ -44,3 +44,23 @@ Vendored `app/design-floor/tokens.css` (header `css-vars` 1.0.0, แก้ไม
 `--accent-text` `#f4c744` (สีเน้นเมื่อใช้เป็นตัวอักษร) 11.31:1 บนพื้นหลัง, 9.5:1 บน panel
 
 Dark mode: ไม่มี (visual world นี้มีธีมเดียว) Waivers: ไม่มี
+
+## Page structure
+
+หน้าแรกเป็นผังโครงการพลังงานมองจากด้านบน (`app/page.tsx`, สไตล์ใน `app/structure.css`)
+
+- Hero เต็มความกว้างบนตารางสำรวจ: วงโคจรและดวงอาทิตย์ของ artifact ขยายใหญ่ล้นขอบขวา, promise / thesis / CTA / caption อยู่ซ้าย
+- แถบ legend: สำหรับใคร / เริ่มจาก / สถานะ พร้อมสัญลักษณ์ผัง
+- ป้าย `01`: problem อยู่บนเส้นขอบฟ้าที่มีดวงอาทิตย์ครึ่งดวง
+- `#offer`: 4 แปลง (PLOT A offer, B scope เป็นแผงเซลล์ 2×2, C สิ่งที่จะได้, D สิ่งที่เรายังไม่อ้าง; ป้ายเป็นเลขกำกับอย่างเดียว) วางรอบเส้น grid กลางและดวงอาทิตย์; จอแคบเป็นราวแนวตั้งด้านซ้าย
+- `#flow`: แถบเต็มความกว้าง `PROJECT / PERMIT / GRID` พร้อม FlowDiagram
+- `#readiness`: ป้าย `02`, readiness note มีแถบเหลืองด้านบน
+
+## Identity (รอบ 2, 2026-12-11)
+
+ไฟล์ `app/identity.css` (โหลดท้ายสุด) และ `components/identity.tsx`
+
+- โลโก้: sun ring — ดวงอาทิตย์ในวงรัศมี 12 แฉกเหนือเส้นขอบฟ้า (SVG)
+- เมนู: ช่องมิเตอร์มีสัญลักษณ์สี่เหลี่ยมทึบ / กรอบ / วงกลม (ชุดเดียวกับ legend); ปุ่มหลัก: แผ่นเหลืองขอบหน้าโค้งแบบพระอาทิตย์ขึ้น
+- หัวข้อ section: h2 ขึ้นต้นด้วยพระอาทิตย์ครึ่งดวง ป้าย PLOT มีขีดเหลืองนำหน้า
+- ภาพหลัก: ผังโครงการมองจากด้านบนแทนวงโคจรเปล่า — เส้นทางดวงอาทิตย์มีจุดชั่วโมง, แผงโซลาร์ใน PLOT A–D, inverter, สายไฟ, สถานีไฟฟ้าและเสาส่งออกสู่ grid; ไม่มีกำลังผลิตหรือสถานที่จริง (`aria-hidden`) จอแคบซ่อนตัวอักษรใน SVG
