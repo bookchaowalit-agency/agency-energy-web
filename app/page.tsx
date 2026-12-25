@@ -43,20 +43,20 @@ export default function HomePage() {
             </div>
             {/* No portfolio link here: the readiness meter below holds the page's one link to it (pSEO plan). */}
             {locked ? <p className="locked-note">{site.fit}</p> : null}
-            <Link className="pseo-home-link" href={servicePath}>ดู service page <span aria-hidden="true">↗</span></Link>
-            <p className="artifact-caption field-caption" lang="en">{site.design.artifactCaption}</p>
+            <Link className="pseo-home-link" href={servicePath}>ดูรายละเอียดบริการ <span aria-hidden="true">↗</span></Link>
+            <p className="artifact-caption field-caption">{site.design.artifactCaption}</p>
           </div>
         </section>
 
-        <section className="field-legend" aria-label="ขอบเขตของ vertical">
+        <section className="field-legend" aria-label="สรุปบริการ">
           <div><span>สำหรับใคร</span><strong>{site.buyer}</strong></div>
-          <div><span>เริ่มจาก</span><strong>{site.offer}</strong></div>
+          <div><span>บริการแรก</span><strong>{site.offer}</strong></div>
           <div><span>สถานะ</span><strong>{readiness.label}</strong></div>
         </section>
 
         <section className="field-horizon" aria-labelledby="field-problem">
           <p className="field-label" lang="en">01</p>
-          <h2 id="field-problem">โจทย์ที่ต้องทำให้เห็นชัด</h2>
+          <h2 id="field-problem">ปัญหาที่อยากช่วยแก้</h2>
           <p className="field-horizon-text">{site.problem}</p>
         </section>
 
@@ -69,27 +69,27 @@ export default function HomePage() {
           <div className="field-core" aria-hidden="true"><span className="field-core-sun" /><span className="field-core-line" /></div>
           <div className="field-panel field-scope">
             <p className="field-label" lang="en">PLOT B</p>
-            <h3>ขอบเขตตั้งต้น</h3>
+            <h3>ขอบเขตที่วางแผนไว้</h3>
             <ul className="field-array">
-              {site.scope.map((item, index) => <li key={item}><span aria-hidden="true">B{index + 1}</span><strong><LangText text={item} /></strong></li>)}
+              {site.scopeLabels.map((item, index) => <li key={item}><span aria-hidden="true">B{index + 1}</span><strong><LangText text={item} /></strong></li>)}
             </ul>
           </div>
           <div className="field-panel field-asset">
             <p className="field-label" lang="en">PLOT C</p>
-            <h3>สิ่งที่ต้อง build</h3>
-            <p>{site.asset}</p>
+            <h3>สิ่งที่จะได้</h3>
+            <ul className="plain-list">{pseoService.deliverables.map((item) => <li key={item}>{item}</li>)}</ul>
           </div>
           <div className="field-panel field-fit">
             <p className="field-label" lang="en">PLOT D</p>
-            <h3>fit ตอนนี้</h3>
-            <p>{site.fit}</p>
+            <h3>สิ่งที่เรายังไม่อ้าง</h3>
+            <ul className="plain-list">{pseoService.evidence.map((item) => <li key={item}>{item}</li>)}</ul>
           </div>
         </section>
 
         <section id="flow" className="flow-section field-band" aria-labelledby="flow-title">
           <div className="field-band-inner">
             <p className="field-label" lang="en">PROJECT / PERMIT / GRID</p>
-            <h2 id="flow-title">ขั้นตอนทำงาน</h2>
+            <h2 id="flow-title">เริ่มอย่างไร</h2>
             <FlowDiagram spec={serviceFlow} ariaLabel={`${site.offer}: ${pseoService.workflow.join(' → ')}`} />
           </div>
         </section>
@@ -97,7 +97,7 @@ export default function HomePage() {
         <section id="readiness" className="field-meter" aria-labelledby="field-readiness">
           <div>
             <p className="field-label" lang="en">02</p>
-            <h2 id="field-readiness">สถานะที่พูดได้ตรง ๆ</h2>
+            <h2 id="field-readiness">ตอนนี้อยู่ขั้นไหน</h2>
             <p>หน้านี้เป็นตัวอย่างแนวคิดบริการ ยังไม่มีแบบฟอร์มรับงานและไม่เก็บข้อมูลลูกค้า</p>
           </div>
           <div className="readiness-note">
@@ -108,7 +108,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        <footer className="site-footer field-footer"><span>SE / {site.name}</span><span>ตัวอย่างบริการ · ไม่มีชื่อหรือผลงานลูกค้า</span><SiteLinks /></footer>
+        <footer className="site-footer field-footer"><span>{site.name}</span><span>ตัวอย่างบริการ · ไม่มีชื่อหรือผลงานลูกค้า</span><SiteLinks /></footer>
       </main>
     </div>
   );

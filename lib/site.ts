@@ -3,20 +3,27 @@ export const site = {
   "slug": "energy",
   "name": "Energy",
   "thaiName": "พลังงาน",
-  "buyer": "Energy developer, industrial owner และ infrastructure investor",
-  "promise": "พัฒนาและเดินระบบพลังงานที่เชื่อถือได้ พร้อม economics และ risk ที่ตรวจได้",
-  "problem": "โครงการพลังงานต้องพิสูจน์ economics, permits, grid และ operating risk ก่อนใช้ทุน",
-  "offer": "Energy project development map (future)",
-  "offerDetail": "วาง project, permit, grid, financing และ operating evidence boundary ก่อนพัฒนา asset",
-  "fit": "หน้า portfolio สำหรับความสามารถในอนาคต ยังไม่ใช่ผู้ผลิตพลังงานหรือผู้รับประกัน economics",
-  "cta": "ดู future capability",
+  "buyer": "ผู้พัฒนาโครงการพลังงาน เจ้าของโรงงาน และผู้ลงทุนโครงสร้างพื้นฐาน",
+  "promise": "เห็นความคุ้มทุนและความเสี่ยงของโครงการพลังงานก่อนลงเงิน",
+  "problem": "โครงการพลังงานต้องตอบเรื่องความคุ้มทุน ใบอนุญาต การเชื่อมสายส่ง และความเสี่ยงตอนเดินเครื่อง ก่อนลงเงิน",
+  "offer": "แผนผังพัฒนาโครงการพลังงาน",
+  "offerDetail": "วางให้เห็นว่าโครงการต้องมีใบอนุญาต การเชื่อมสายส่ง เงินทุน และหลักฐานการเดินระบบอะไรบ้าง ก่อนเริ่มพัฒนา",
+  "fit": "ยังเป็นแผนในอนาคต เราไม่ใช่ผู้ผลิตไฟฟ้า และไม่รับประกันความคุ้มทุน",
+  "cta": "ดูว่าวางแผนทำอะไรไว้",
   "scope": [
     "Generation",
     "Storage",
     "Grid",
     "Energy markets"
   ],
-  "asset": "Energy projects · operating rights · generation and storage assets",
+  // Thai wording for the pages. `scope` stays ASCII: the social card font has no Thai glyphs.
+  "scopeLabels": [
+    "การผลิตไฟฟ้า",
+    "การกักเก็บพลังงาน",
+    "ระบบสายส่ง",
+    "ตลาดพลังงาน"
+  ],
+  "asset": "โครงการพลังงาน สิทธิดำเนินการ และระบบผลิตกับกักเก็บไฟ",
   "stage": "P3",
   "status": "locked",
   "design": {
@@ -26,8 +33,8 @@ export const site = {
     "motif": "solarfield",
     "world": "Solar field and project map",
     "material": "night field / solar yellow / steel line",
-    "thesis": "วาง project, permit, grid, financing และ operating risk ก่อนพลังงานต้องพิสูจน์ตัวเอง",
-    "artifactCaption": "Future project capability preview — no energy production or economics guarantee.",
+    "thesis": "เรียงใบอนุญาต สายส่ง เงินทุน และความเสี่ยงให้เห็น ก่อนตัดสินใจสร้าง",
+    "artifactCaption": "ภาพตัวอย่างแนวคิด ไม่ได้ผลิตไฟฟ้าและไม่รับประกันความคุ้มทุน",
     "colors": {
       "bg": "#121714",
       "ink": "#f4f3e7",

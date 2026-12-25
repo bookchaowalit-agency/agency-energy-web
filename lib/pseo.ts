@@ -21,30 +21,30 @@ export type PseoService = Readonly<{
 export const pseoService: PseoService = {
   "kind": "service",
   "slug": "energy-project-development-map",
-  "name": "Energy project development map (future)",
-  "title": "Energy Project Development Map สำหรับโครงการพลังงาน",
-  "description": "วาง project, permit, grid, financing และ operating evidence boundary ก่อนพัฒนา asset",
-  "intent": "ต้องการเห็น economics, permit, grid และ operating risk ของโครงการพลังงานก่อนใช้ทุน",
-  "buyer": "Energy developer, industrial owner และ infrastructure investor",
-  "context": "เป็น future capability สำหรับ project map ไม่ใช่ผู้ผลิตพลังงาน ผู้รับประกัน economics หรือผู้ให้คำแนะนำการลงทุน",
+  "name": "แผนผังพัฒนาโครงการพลังงาน",
+  "title": "แผนผังพัฒนาโครงการพลังงาน ก่อนตัดสินใจลงเงิน",
+  "description": "วางให้เห็นว่าโครงการต้องมีใบอนุญาต การเชื่อมสายส่ง เงินทุน และหลักฐานการเดินระบบอะไรบ้าง ก่อนเริ่มพัฒนา",
+  "intent": "อยากเห็นความคุ้มทุน ใบอนุญาต สายส่ง และความเสี่ยงของโครงการก่อนใช้เงินลงทุน",
+  "buyer": "ผู้พัฒนาโครงการพลังงาน เจ้าของโรงงาน และผู้ลงทุนโครงสร้างพื้นฐาน",
+  "context": "เป็นแผนบริการทำแผนผังโครงการ ยังไม่เปิดรับงาน เราไม่ใช่ผู้ผลิตไฟฟ้า ไม่รับประกันความคุ้มทุน และไม่ให้คำแนะนำการลงทุน",
   "workflow": [
-    "กำหนด project, geography และ decision gate",
-    "ทำ map ของ permit, grid, capital และ operating dependency",
-    "แยก evidence จริงจาก assumption และ missing diligence",
-    "ส่ง development map ให้ project sponsor และ qualified partner"
+    "กำหนดโครงการ พื้นที่ และจุดที่ต้องตัดสินใจ",
+    "ทำผังว่าใบอนุญาต สายส่ง เงินทุน และการเดินระบบขึ้นต่อกันอย่างไร",
+    "แยกหลักฐานจริงออกจากข้อสันนิษฐานและเรื่องที่ยังไม่ได้ตรวจ",
+    "ส่งแผนผังให้เจ้าของโครงการและผู้เชี่ยวชาญพันธมิตร"
   ],
   "deliverables": [
-    "project development boundary",
-    "permit/grid/capital dependency map",
-    "risk and evidence register",
-    "next-stage diligence plan"
+    "ขอบเขตการพัฒนาโครงการ",
+    "ผังใบอนุญาต สายส่ง และเงินทุน",
+    "ทะเบียนความเสี่ยงและหลักฐาน",
+    "แผนตรวจสอบขั้นถัดไป"
   ],
   "evidence": [
-    "ไม่อ้าง permit, capacity, PPA, IRR หรือ project pipeline ที่ยังไม่มีหลักฐาน",
-    "ไม่เปิดเผยโครงการหรือข้อมูลที่เป็นความลับใน public content",
-    "engineering, legal และ financing ต้องผ่าน partner ที่เหมาะสม"
+    "ไม่อ้างใบอนุญาต กำลังผลิต สัญญาซื้อขายไฟ ผลตอบแทน (IRR) หรือโครงการในมือที่ไม่มีหลักฐาน",
+    "ไม่เปิดเผยโครงการหรือข้อมูลลับบนเว็บนี้",
+    "งานวิศวกรรม กฎหมาย และการเงินต้องผ่านพันธมิตรที่เหมาะสม"
   ],
-  "readiness": "ต้องมี energy lead, regulatory/engineering reviewer, project evidence และ permit boundary ก่อนเปิด inquiry",
+  "readiness": "จะเปิดรับงานเมื่อมีผู้นำด้านพลังงาน ผู้ตรวจด้านกฎระเบียบและวิศวกรรม หลักฐานโครงการ และขอบเขตเรื่องใบอนุญาตที่ชัดเจน",
   "agencySlug": "energy",
   "agencyName": "Energy",
   "agencyThaiName": "พลังงาน",
