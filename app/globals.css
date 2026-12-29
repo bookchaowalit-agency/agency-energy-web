@@ -237,3 +237,7 @@ a { color: inherit; }
   .flow-section { padding: 67px 0; }
   .flow-section h2 { font-size: clamp(37px, 12vw, 62px); }
 }
+
+/* Short lists the home page shows inside its statement rows. */
+.plain-list { margin: 0; padding-left: 1.2em; }
+.plain-list li { line-height: 1.75; overflow-wrap: anywhere; }

@@ -10,7 +10,7 @@
 
 ## Signature artifact
 
-Future project capability preview — no energy production or economics guarantee.
+ภาพตัวอย่างแนวคิด ไม่ได้ผลิตไฟฟ้าและไม่รับประกันความคุ้มทุน
 
 Artifact ใช้ geometry ที่อธิบายภาษาของ vertical นี้และทำหน้าที่เป็น evidence loom: buyer → problem → offer → readiness
 
@@ -52,7 +52,7 @@ Dark mode: ไม่มี (visual world นี้มีธีมเดียว
 - Hero เต็มความกว้างบนตารางสำรวจ: วงโคจรและดวงอาทิตย์ของ artifact ขยายใหญ่ล้นขอบขวา, promise / thesis / CTA / caption อยู่ซ้าย
 - แถบ legend: สำหรับใคร / เริ่มจาก / สถานะ พร้อมสัญลักษณ์ผัง
 - ป้าย `01`: problem อยู่บนเส้นขอบฟ้าที่มีดวงอาทิตย์ครึ่งดวง
-- `#offer`: 4 แปลง (PLOT A offer, B scope เป็นแผงเซลล์ 2×2, C asset, D fit; ป้ายเป็นเลขกำกับอย่างเดียว) วางรอบเส้น grid กลางและดวงอาทิตย์; จอแคบเป็นราวแนวตั้งด้านซ้าย
+- `#offer`: 4 แปลง (PLOT A offer, B scope เป็นแผงเซลล์ 2×2, C สิ่งที่จะได้, D สิ่งที่เรายังไม่อ้าง; ป้ายเป็นเลขกำกับอย่างเดียว) วางรอบเส้น grid กลางและดวงอาทิตย์; จอแคบเป็นราวแนวตั้งด้านซ้าย
 - `#flow`: แถบเต็มความกว้าง `PROJECT / PERMIT / GRID` พร้อม FlowDiagram
 - `#readiness`: ป้าย `02`, readiness note มีแถบเหลืองด้านบน
 
