@@ -49,15 +49,15 @@
 .field-horizon-text { max-width: 860px; margin: 22px auto 0; font-size: clamp(20px, 2.2vw, 30px); line-height: 1.6; overflow-wrap: anywhere; }
 
 /* Offer: four plots around a central sun and grid line. */
-.field-plan { display: grid; grid-template-columns: minmax(0, 1fr) 132px minmax(0, 1fr); grid-template-areas: "intro core asset" "scope core fit"; gap: 28px 0; padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(72px, 9vw, 128px); border-top: 1px solid var(--line); }
+.field-plan { display: grid; grid-template-columns: minmax(0, 1fr) 132px minmax(0, 1fr); grid-template-areas: "intro core scope" "asset core fit"; gap: 28px 0; padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(72px, 9vw, 128px); border-top: 1px solid var(--line); }
 .field-intro { grid-area: intro; }.field-scope { grid-area: scope; }.field-asset { grid-area: asset; }.field-fit { grid-area: fit; }
 .field-core { position: relative; grid-area: core; }
 .field-core-line { position: absolute; top: 0; bottom: 0; left: 50%; width: 2px; background: repeating-linear-gradient(180deg, var(--accent) 0 14px, transparent 14px 22px); transform: translateX(-50%); }
 .field-core-sun { position: absolute; z-index: 1; top: 50%; left: 50%; width: 64px; height: 64px; background: var(--accent); border-radius: 50%; box-shadow: 0 0 0 12px var(--bg), 0 0 0 13px var(--line); transform: translate(-50%, -50%); }
 .field-panel { position: relative; padding: clamp(20px, 2.4vw, 32px); background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--accent); }
-.field-intro::after, .field-scope::after, .field-asset::before, .field-fit::before { position: absolute; top: 50%; width: 66px; height: 1px; background: var(--accent); content: ''; }
-.field-intro::after, .field-scope::after { right: -67px; }
-.field-asset::before, .field-fit::before { left: -67px; }
+.field-intro::after, .field-asset::after, .field-scope::before, .field-fit::before { position: absolute; top: 50%; width: 66px; height: 1px; background: var(--accent); content: ''; }
+.field-intro::after, .field-asset::after { right: -67px; }
+.field-scope::before, .field-fit::before { left: -67px; }
 .field-panel h2, .field-panel h3 { margin: 10px 0 0; font-family: var(--sans); font-weight: 700; letter-spacing: normal; line-height: 1.35; overflow-wrap: anywhere; }
 .field-panel h2 { font-size: clamp(26px, 2.6vw, 36px); }
 .field-panel h3 { font-size: clamp(20px, 1.8vw, 24px); }
@@ -93,7 +93,7 @@
   .field-main > .field-plan { padding-left: calc(var(--field-pad) + 34px); }
   .field-core { position: absolute; top: clamp(56px, 7vw, 96px); bottom: clamp(72px, 9vw, 128px); left: calc(var(--field-pad) + 11px); width: 2px; }
   .field-core-sun { top: 0; width: 24px; height: 24px; box-shadow: 0 0 0 6px var(--bg); }
-  .field-intro::after, .field-scope::after, .field-asset::before, .field-fit::before { right: auto; left: -23px; width: 22px; }
+  .field-intro::after, .field-asset::after, .field-scope::before, .field-fit::before { right: auto; left: -23px; width: 22px; }
   .field-plan { position: relative; }
   .field-meter { grid-template-columns: 1fr; }
 }
